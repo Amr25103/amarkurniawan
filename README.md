@@ -1,0 +1,2 @@
+# amarkurniawan
+TUGAS ALGORITMA GENETIKA
